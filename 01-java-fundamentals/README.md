@@ -1,16 +1,43 @@
 # Java Fundamentals
 
-This folder contains my initial studies in programming logic and Java core concepts. 
-The focus here is on building a solid foundation for Object-Oriented Programming and Backend development.
+This folder contains my studies in programming logic and Java core concepts, building a solid foundation for object-oriented programming and backend development.
 
-### Topics Covered
-- **Programming Logic:** Variables, loops, conditional structures, and operators.
-- **Java Syntax:** Understanding how the language works, input/output, and code structure.
-- **Problem Solving:** Small exercises to develop algorithmic thinking and basic data manipulation.
+## Topics Covered
 
-### Goals
-- Master the basics to support advanced OOP and Spring Framework studies.
-- Develop clean, readable, and efficient code.
+- Variables, data types and operators
+- Conditional statements and switch expressions
+- Loops and control flow
+- Input and output
+- Accumulators and counters
+- BigDecimal and monetary calculations
+- Business rule validation
+- State management
+- Problem solving and code refactoring
+
+## Study Organization
+
+- Exercises 01–14: Initial Java fundamentals studies.
+- [15-fundamentals-review](15-fundamentals-review/): Practical review and diagnostic exercises completed in December 2026.
+
+## Fundamentals Review
+
+| Application | Main concepts |
+|---|---|
+| Payroll | Sequential programming and monetary calculations |
+| DiscountCalculator | Conditional statements and business rules |
+| Calculator | Switch expressions and operation validation |
+| NumberAnalyzer | Loops, accumulators and counters |
+| LoginSystem | Boolean expressions and attempt control |
+| BankSystem | State management and transaction validation |
+| InventoryControl | Inventory management and integrated programming fundamentals |
+
+## Next Steps
+
+- Methods, parameters and return types.
+- Separation of responsibilities.
+- Classes, objects and encapsulation.
+- Progressive development of the Inventory System.
 
 ---
+
 *Developed as part of my Software Engineering journey.*
